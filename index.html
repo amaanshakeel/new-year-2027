@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Happy New Year 2027</title>
+<meta name="description" content="Fireworks, golden particles and a New Year wish for 2027.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Happy New Year 2027">
+<meta property="og:description" content="Fireworks, golden particles and a New Year wish for 2027.">
+<meta property="og:url" content="https://amaanshakeel.github.io/new-year-2027/">
+<meta property="og:image" content="https://amaanshakeel.github.io/new-year-2027/preview.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700;900&family=Great+Vibes&family=Poppins:wght@300;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="fireworks" aria-hidden="true"></canvas>
+<canvas id="text" aria-hidden="true"></canvas>
+<div id="veil"></div>
+
+<form id="ask" hidden>
+  <label for="name">What’s your name?</label>
+  <input id="name" maxlength="30" autocomplete="given-name">
+  <button>Continue</button>
+  <button type="button" id="skip">Skip</button>
+</form>
+
+<main id="countdown" hidden>
+  <h1>The Countdown to 2027</h1>
+  <div id="timer" role="timer">
+    <div class="unit"><b id="days">00</b><span>Days</span></div>
+    <div class="unit"><b id="hours">00</b><span>Hours</span></div>
+    <div class="unit"><b id="minutes">00</b><span>Minutes</span></div>
+    <div class="unit"><b id="seconds">00</b><span>Seconds</span></div>
+  </div>
+  <p>A new chapter is about to begin...</p>
+  <p class="script">Get ready for a magical beginning.</p>
+</main>
+
+<section id="greeting" aria-live="polite" hidden>
+  <h2 class="sr">Happy New Year! 2027</h2>
+  <p id="hello" class="script" hidden></p>
+  <p>May this year bring new opportunities, endless happiness, beautiful memories, and success in everything you do.</p>
+  <p class="script">Here's to new beginnings and unforgettable moments.</p>
+</section>
+<script src="script.js"></script>
+</body>
+</html>
